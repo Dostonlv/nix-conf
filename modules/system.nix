@@ -148,6 +148,12 @@
       #media-session.enable = true;
     };
 
-    # udev.packages = with pkgs; [gnome-settings-daemon];
+    udev.packages = with pkgs; [
+      # For KDE's hardware discovery and storage subsystem
+      kdePackages.solid
+
+      # For KDE connect device discovery (if you use it)
+      kdePackages.kdeconnect-kde
+    ];
   };
 }

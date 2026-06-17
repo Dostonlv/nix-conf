@@ -15,9 +15,11 @@
   ];
 
   # Bootloader.
-  # boot.loader.systemd-boot.enable = true;
-  # boot.loader.efi.canTouchEfiVariables = true;
+  boot.loader.systemd-boot.enable = true;
+  boot.loader.efi.canTouchEfiVariables = true;
 
+  # Enable the X11 windowing system.
+  services.xserver.enable = true;
 
   networking.hostName = "nixos"; # Define your hostname.
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
@@ -27,7 +29,7 @@
   # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
 
   # Enable networking
-  #   networking.networkmanager.enable = true;
+  networking.networkmanager.enable = true;
   #   networking.defaultGateway = "192.168.5.201";
 
   # for Nvidia GPU
